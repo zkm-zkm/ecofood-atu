@@ -1,0 +1,1179 @@
+{
+  "reports": [
+    {
+      "id": "EF-3000",
+      "org": "ТПП кафедрасы",
+      "owner": "tpp@atu.kz",
+      "period": "2026-09",
+      "kg": 22,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Оқу зертханасы",
+      "date": "2026-09-11",
+      "entries": [
+        {
+          "id": "R-0-0-0",
+          "date": "2026-09-10",
+          "type": "Орама қалдықтары",
+          "quantity": 12,
+          "unit": "kg",
+          "disposal": "Қайта өңдеу",
+          "source": "Оқу зертханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-0-0-1",
+          "date": "2026-09-11",
+          "type": "Ет сүйектері",
+          "quantity": 10,
+          "unit": "kg",
+          "disposal": "ҚТҚ шығару",
+          "source": "Оқу зертханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-09-12T09:00:00.000Z",
+      "updatedAt": "2026-09-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3001",
+      "org": "ТХиПП кафедрасы",
+      "owner": "txpp@atu.kz",
+      "period": "2026-09",
+      "kg": 28,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Оқу зертханасы",
+      "date": "2026-09-11",
+      "entries": [
+        {
+          "id": "R-0-1-0",
+          "date": "2026-09-10",
+          "type": "Жұмыртқа қабығы",
+          "quantity": 15,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Оқу зертханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-0-1-1",
+          "date": "2026-09-11",
+          "type": "Жеміс-көкөніс қалдықтары",
+          "quantity": 13,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Оқу зертханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-09-12T09:00:00.000Z",
+      "updatedAt": "2026-09-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3002",
+      "org": "ATU INN оқу-қонақ үй кешені",
+      "owner": "inn@atu.kz",
+      "period": "2026-09",
+      "kg": 46,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Қонақ үй асханасы",
+      "date": "2026-09-11",
+      "entries": [
+        {
+          "id": "R-0-2-0",
+          "date": "2026-09-10",
+          "type": "Көкөніс қабықтары",
+          "quantity": 24,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Қонақ үй асханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-0-2-1",
+          "date": "2026-09-11",
+          "type": "Сатылмаған өнім қалдықтары",
+          "quantity": 22,
+          "unit": "kg",
+          "disposal": "Артық тағамды беру",
+          "source": "Қонақ үй асханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-09-12T09:00:00.000Z",
+      "updatedAt": "2026-09-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3003",
+      "org": "АТУ кофеханасы (ЖК «Canella»)",
+      "owner": "cafe@atu.kz",
+      "period": "2026-09",
+      "kg": 18,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Кофе-бар",
+      "date": "2026-09-11",
+      "entries": [
+        {
+          "id": "R-0-3-0",
+          "date": "2026-09-10",
+          "type": "Кофе сығындысы",
+          "quantity": 10,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Кофе-бар",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-0-3-1",
+          "date": "2026-09-11",
+          "type": "Картон ыдыс",
+          "quantity": 8,
+          "unit": "kg",
+          "disposal": "Қайта өңдеу",
+          "source": "Кофе-бар",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-09-12T09:00:00.000Z",
+      "updatedAt": "2026-09-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3004",
+      "org": "1, 2-корпустар асхана кешені (ЖК «Искандер»)",
+      "owner": "user@atu.kz",
+      "period": "2026-09",
+      "kg": 32,
+      "liters": 30,
+      "type": "Бірнеше санат",
+      "source": "1-корпус асханасы",
+      "date": "2026-09-11",
+      "entries": [
+        {
+          "id": "R-0-4-0",
+          "date": "2026-09-10",
+          "type": "Залдан шыққан тағам қалдықтары",
+          "quantity": 32,
+          "unit": "kg",
+          "disposal": "ҚТҚ шығару",
+          "source": "1-корпус асханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-0-4-1",
+          "date": "2026-09-11",
+          "type": "Пайдаланылған май",
+          "quantity": 30,
+          "unit": "l",
+          "disposal": "Арнайы жинау",
+          "source": "1-корпус асханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-09-12T09:00:00.000Z",
+      "updatedAt": "2026-09-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3005",
+      "org": "ТПП кафедрасы",
+      "owner": "tpp@atu.kz",
+      "period": "2026-10",
+      "kg": 19,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Оқу зертханасы",
+      "date": "2026-10-11",
+      "entries": [
+        {
+          "id": "R-1-0-0",
+          "date": "2026-10-10",
+          "type": "Орама қалдықтары",
+          "quantity": 10.5,
+          "unit": "kg",
+          "disposal": "Қайта өңдеу",
+          "source": "Оқу зертханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-1-0-1",
+          "date": "2026-10-11",
+          "type": "Ет сүйектері",
+          "quantity": 8.5,
+          "unit": "kg",
+          "disposal": "ҚТҚ шығару",
+          "source": "Оқу зертханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-10-12T09:00:00.000Z",
+      "updatedAt": "2026-10-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3006",
+      "org": "ТХиПП кафедрасы",
+      "owner": "txpp@atu.kz",
+      "period": "2026-10",
+      "kg": 25,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Оқу зертханасы",
+      "date": "2026-10-11",
+      "entries": [
+        {
+          "id": "R-1-1-0",
+          "date": "2026-10-10",
+          "type": "Жұмыртқа қабығы",
+          "quantity": 13.5,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Оқу зертханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-1-1-1",
+          "date": "2026-10-11",
+          "type": "Жеміс-көкөніс қалдықтары",
+          "quantity": 11.5,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Оқу зертханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-10-12T09:00:00.000Z",
+      "updatedAt": "2026-10-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3007",
+      "org": "ATU INN оқу-қонақ үй кешені",
+      "owner": "inn@atu.kz",
+      "period": "2026-10",
+      "kg": 43,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Қонақ үй асханасы",
+      "date": "2026-10-11",
+      "entries": [
+        {
+          "id": "R-1-2-0",
+          "date": "2026-10-10",
+          "type": "Көкөніс қабықтары",
+          "quantity": 22.5,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Қонақ үй асханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-1-2-1",
+          "date": "2026-10-11",
+          "type": "Сатылмаған өнім қалдықтары",
+          "quantity": 20.5,
+          "unit": "kg",
+          "disposal": "Артық тағамды беру",
+          "source": "Қонақ үй асханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-10-12T09:00:00.000Z",
+      "updatedAt": "2026-10-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3008",
+      "org": "АТУ кофеханасы (ЖК «Canella»)",
+      "owner": "cafe@atu.kz",
+      "period": "2026-10",
+      "kg": 15,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Кофе-бар",
+      "date": "2026-10-11",
+      "entries": [
+        {
+          "id": "R-1-3-0",
+          "date": "2026-10-10",
+          "type": "Кофе сығындысы",
+          "quantity": 8.5,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Кофе-бар",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-1-3-1",
+          "date": "2026-10-11",
+          "type": "Картон ыдыс",
+          "quantity": 6.5,
+          "unit": "kg",
+          "disposal": "Қайта өңдеу",
+          "source": "Кофе-бар",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-10-12T09:00:00.000Z",
+      "updatedAt": "2026-10-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3009",
+      "org": "1, 2-корпустар асхана кешені (ЖК «Искандер»)",
+      "owner": "user@atu.kz",
+      "period": "2026-10",
+      "kg": 30.5,
+      "liters": 28.5,
+      "type": "Бірнеше санат",
+      "source": "1-корпус асханасы",
+      "date": "2026-10-11",
+      "entries": [
+        {
+          "id": "R-1-4-0",
+          "date": "2026-10-10",
+          "type": "Залдан шыққан тағам қалдықтары",
+          "quantity": 30.5,
+          "unit": "kg",
+          "disposal": "ҚТҚ шығару",
+          "source": "1-корпус асханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-1-4-1",
+          "date": "2026-10-11",
+          "type": "Пайдаланылған май",
+          "quantity": 28.5,
+          "unit": "l",
+          "disposal": "Арнайы жинау",
+          "source": "1-корпус асханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-10-12T09:00:00.000Z",
+      "updatedAt": "2026-10-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3010",
+      "org": "ТПП кафедрасы",
+      "owner": "tpp@atu.kz",
+      "period": "2026-11",
+      "kg": 16,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Оқу зертханасы",
+      "date": "2026-11-11",
+      "entries": [
+        {
+          "id": "R-2-0-0",
+          "date": "2026-11-10",
+          "type": "Орама қалдықтары",
+          "quantity": 9,
+          "unit": "kg",
+          "disposal": "Қайта өңдеу",
+          "source": "Оқу зертханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-2-0-1",
+          "date": "2026-11-11",
+          "type": "Ет сүйектері",
+          "quantity": 7,
+          "unit": "kg",
+          "disposal": "ҚТҚ шығару",
+          "source": "Оқу зертханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-11-12T09:00:00.000Z",
+      "updatedAt": "2026-11-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3011",
+      "org": "ТХиПП кафедрасы",
+      "owner": "txpp@atu.kz",
+      "period": "2026-11",
+      "kg": 22,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Оқу зертханасы",
+      "date": "2026-11-11",
+      "entries": [
+        {
+          "id": "R-2-1-0",
+          "date": "2026-11-10",
+          "type": "Жұмыртқа қабығы",
+          "quantity": 12,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Оқу зертханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-2-1-1",
+          "date": "2026-11-11",
+          "type": "Жеміс-көкөніс қалдықтары",
+          "quantity": 10,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Оқу зертханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-11-12T09:00:00.000Z",
+      "updatedAt": "2026-11-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3012",
+      "org": "ATU INN оқу-қонақ үй кешені",
+      "owner": "inn@atu.kz",
+      "period": "2026-11",
+      "kg": 40,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Қонақ үй асханасы",
+      "date": "2026-11-11",
+      "entries": [
+        {
+          "id": "R-2-2-0",
+          "date": "2026-11-10",
+          "type": "Көкөніс қабықтары",
+          "quantity": 21,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Қонақ үй асханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-2-2-1",
+          "date": "2026-11-11",
+          "type": "Сатылмаған өнім қалдықтары",
+          "quantity": 19,
+          "unit": "kg",
+          "disposal": "Артық тағамды беру",
+          "source": "Қонақ үй асханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-11-12T09:00:00.000Z",
+      "updatedAt": "2026-11-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3013",
+      "org": "АТУ кофеханасы (ЖК «Canella»)",
+      "owner": "cafe@atu.kz",
+      "period": "2026-11",
+      "kg": 12,
+      "liters": 0,
+      "type": "Бірнеше санат",
+      "source": "Кофе-бар",
+      "date": "2026-11-11",
+      "entries": [
+        {
+          "id": "R-2-3-0",
+          "date": "2026-11-10",
+          "type": "Кофе сығындысы",
+          "quantity": 7,
+          "unit": "kg",
+          "disposal": "Компост",
+          "source": "Кофе-бар",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-2-3-1",
+          "date": "2026-11-11",
+          "type": "Картон ыдыс",
+          "quantity": 5,
+          "unit": "kg",
+          "disposal": "Қайта өңдеу",
+          "source": "Кофе-бар",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-11-12T09:00:00.000Z",
+      "updatedAt": "2026-11-12T11:00:00.000Z"
+    },
+    {
+      "id": "EF-3014",
+      "org": "1, 2-корпустар асхана кешені (ЖК «Искандер»)",
+      "owner": "user@atu.kz",
+      "period": "2026-11",
+      "kg": 29,
+      "liters": 27,
+      "type": "Бірнеше санат",
+      "source": "1-корпус асханасы",
+      "date": "2026-11-11",
+      "entries": [
+        {
+          "id": "R-2-4-0",
+          "date": "2026-11-10",
+          "type": "Залдан шыққан тағам қалдықтары",
+          "quantity": 29,
+          "unit": "kg",
+          "disposal": "ҚТҚ шығару",
+          "source": "1-корпус асханасы",
+          "reason": "over",
+          "price": 1100,
+          "notes": "",
+          "photo": ""
+        },
+        {
+          "id": "R-2-4-1",
+          "date": "2026-11-11",
+          "type": "Пайдаланылған май",
+          "quantity": 27,
+          "unit": "l",
+          "disposal": "Арнайы жинау",
+          "source": "1-корпус асханасы",
+          "reason": "portion",
+          "price": 700,
+          "notes": "",
+          "photo": ""
+        }
+      ],
+      "status": "approved",
+      "reason": "over",
+      "price": 1100,
+      "notes": "3 айлық демо-деректер",
+      "photo": "",
+      "reviewer": "admin@atu.kz",
+      "versions": [],
+      "createdAt": "2026-11-12T09:00:00.000Z",
+      "updatedAt": "2026-11-12T11:00:00.000Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "EV-0",
+      "reportId": "EF-2042",
+      "action": "submitted",
+      "actor": "c-canteen@atu.kz",
+      "comment": "",
+      "time": "2026-11-07T08:30:00.000Z"
+    },
+    {
+      "id": "EV-1",
+      "reportId": "EF-2039",
+      "action": "returned",
+      "actor": "admin@atu.kz",
+      "comment": "Фотоны анық түсіріңіз",
+      "time": "2026-11-05T11:30:00.000Z"
+    },
+    {
+      "id": "EV-2",
+      "reportId": "EF-2040",
+      "action": "approved",
+      "actor": "admin@atu.kz",
+      "comment": "",
+      "time": "2026-11-05T12:05:00.000Z"
+    }
+  ],
+  "goals": [
+    {
+      "id": "GOAL-1",
+      "org": "Main Canteen",
+      "baseline": 10,
+      "current": 8.8,
+      "target": 2,
+      "updatedAt": "2026-11-07T14:42:45.412Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "NT-843ea3920a",
+      "recipient": "foodtech@atu.kz",
+      "title": "Есеп мерзімі: Food Technology Department",
+      "reportId": "",
+      "time": "2026-11-10T11:52:04.707Z",
+      "read": false
+    },
+    {
+      "id": "NT-49fa9a3571",
+      "recipient": "inn@atu.kz",
+      "title": "Есеп мерзімі: ATU INN",
+      "reportId": "",
+      "time": "2026-11-10T11:52:04.707Z",
+      "read": false
+    },
+    {
+      "id": "NT-87afe243ae",
+      "recipient": "coffee@atu.kz",
+      "title": "Есеп мерзімі: Coffee Point",
+      "reportId": "",
+      "time": "2026-11-10T11:52:04.707Z",
+      "read": false
+    },
+    {
+      "id": "NT-ec222976f2",
+      "recipient": "b-canteen@atu.kz",
+      "title": "Есеп мерзімі: Building B Canteen",
+      "reportId": "",
+      "time": "2026-11-10T11:52:04.707Z",
+      "read": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "TPP-01",
+      "org": "ТПП кафедрасы",
+      "name": "Оқу зертханасы"
+    },
+    {
+      "id": "TXPP-01",
+      "org": "ТХиПП кафедрасы",
+      "name": "Оқу зертханасы"
+    },
+    {
+      "id": "INN-01",
+      "org": "ATU INN оқу-қонақ үй кешені",
+      "name": "Қонақ үй асханасы"
+    },
+    {
+      "id": "CAFE-01",
+      "org": "АТУ кофеханасы (ЖК «Canella»)",
+      "name": "Кофе-бар"
+    },
+    {
+      "id": "ISK-01",
+      "org": "1, 2-корпустар асхана кешені (ЖК «Искандер»)",
+      "name": "1-корпус асханасы"
+    },
+    {
+      "id": "ISK-02",
+      "org": "1, 2-корпустар асхана кешені (ЖК «Искандер»)",
+      "name": "2-корпус асханасы"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "TPP",
+      "name": "ТПП кафедрасы",
+      "kind": "Оқу зертханасы",
+      "building": "Б корпусы",
+      "address": "Фуркат к-сі, 348/4",
+      "template": "TPP_FORM",
+      "deadlineDay": 7,
+      "responsible": "tpp@atu.kz",
+      "active": true
+    },
+    {
+      "id": "TXPP",
+      "name": "ТХиПП кафедрасы",
+      "kind": "Оқу зертханасы",
+      "building": "Б корпусы",
+      "address": "Фуркат к-сі, 348/4",
+      "template": "TXPP_FORM",
+      "deadlineDay": 7,
+      "responsible": "txpp@atu.kz",
+      "active": true
+    },
+    {
+      "id": "INN",
+      "name": "ATU INN оқу-қонақ үй кешені",
+      "kind": "Қоғамдық тамақтану",
+      "building": "ATU INN",
+      "address": "АТУ кампусы",
+      "template": "INN_FORM",
+      "deadlineDay": 7,
+      "responsible": "inn@atu.kz",
+      "active": true
+    },
+    {
+      "id": "CAFE",
+      "name": "АТУ кофеханасы (ЖК «Canella»)",
+      "kind": "Кофехана",
+      "building": "АТУ кампусы",
+      "address": "Фуркат к-сі, 348/4",
+      "template": "CAFE_FORM",
+      "deadlineDay": 5,
+      "responsible": "canella@atu.kz",
+      "active": true
+    },
+    {
+      "id": "ISK",
+      "name": "1, 2-корпустар асхана кешені (ЖК «Искандер»)",
+      "kind": "Асхана",
+      "building": "1 және 2 корпус",
+      "address": "Фуркат к-сі, 348/4",
+      "template": "ISK_FORM",
+      "deadlineDay": 5,
+      "responsible": "user@atu.kz",
+      "active": true
+    }
+  ],
+  "templates": [
+    {
+      "id": "TPP_FORM",
+      "name": "ТПП кафедрасының есебі",
+      "frequency": "monthly",
+      "types": [
+        "Орама қалдықтары",
+        "Ет сүйектері",
+        "Балық сүйектері"
+      ]
+    },
+    {
+      "id": "TXPP_FORM",
+      "name": "ТХиПП кафедрасының есебі",
+      "frequency": "monthly",
+      "types": [
+        "Жұмыртқа қабығы",
+        "Сахароза",
+        "ПЭТ-бөтелке 1,0 л",
+        "Шыны бөтелке",
+        "Нан-тоқаш өнімдері үлгілерінің қалдықтары",
+        "Кондитерлік өнімдер үлгілерінің қалдықтары",
+        "Жеміс-көкөніс қалдықтары",
+        "Алюминий банкалар"
+      ]
+    },
+    {
+      "id": "INN_FORM",
+      "name": "ATU INN айлық есебі",
+      "frequency": "monthly",
+      "types": [
+        "Көкөніс қабықтары",
+        "Ет өнімдерінің кесінділері",
+        "Залдан шыққан тағам қалдықтары",
+        "Сатылмаған өнім қалдықтары",
+        "Пайдаланылған май",
+        "Картон ыдыс"
+      ]
+    },
+    {
+      "id": "CAFE_FORM",
+      "name": "Canella кофеханасының есебі",
+      "frequency": "monthly",
+      "types": [
+        "Кофе сығындысы",
+        "Картон ыдыс",
+        "Тамақ қалдықтары"
+      ]
+    },
+    {
+      "id": "ISK_FORM",
+      "name": "Искандер асханасының күндік және айлық есебі",
+      "frequency": "daily",
+      "types": [
+        "Көкөніс қабықтары",
+        "Ет өнімдерінің кесінділері",
+        "Залдан шыққан тағам қалдықтары",
+        "Сатылмаған өнім қалдықтары",
+        "Пайдаланылған май",
+        "Картон ыдыс"
+      ]
+    }
+  ],
+  "wasteTypes": [
+    {
+      "id": "packaging",
+      "name": "Орама қалдықтары",
+      "unit": "kg",
+      "disposalDefault": "Қайта өңдеу",
+      "recyclable": true,
+      "co2": 0.9,
+      "active": true
+    },
+    {
+      "id": "meat-bones",
+      "name": "Ет сүйектері",
+      "unit": "kg",
+      "disposalDefault": "ҚТҚ шығару",
+      "recyclable": false,
+      "co2": 3.4,
+      "active": true
+    },
+    {
+      "id": "fish-bones",
+      "name": "Балық сүйектері",
+      "unit": "kg",
+      "disposalDefault": "ҚТҚ шығару",
+      "recyclable": false,
+      "co2": 3.1,
+      "active": true
+    },
+    {
+      "id": "egg-shells",
+      "name": "Жұмыртқа қабығы",
+      "unit": "kg",
+      "disposalDefault": "Компост",
+      "recyclable": true,
+      "co2": 0.7,
+      "active": true
+    },
+    {
+      "id": "sucrose",
+      "name": "Сахароза",
+      "unit": "kg",
+      "disposalDefault": "ҚТҚ шығару",
+      "recyclable": false,
+      "co2": 1.2,
+      "active": true
+    },
+    {
+      "id": "pet-bottle",
+      "name": "ПЭТ-бөтелке 1,0 л",
+      "unit": "kg",
+      "disposalDefault": "Қайта өңдеу",
+      "recyclable": true,
+      "co2": 1.8,
+      "active": true
+    },
+    {
+      "id": "glass-bottle",
+      "name": "Шыны бөтелке",
+      "unit": "kg",
+      "disposalDefault": "Қайта өңдеу",
+      "recyclable": true,
+      "co2": 0.5,
+      "active": true
+    },
+    {
+      "id": "bakery-samples",
+      "name": "Нан-тоқаш өнімдері үлгілерінің қалдықтары",
+      "unit": "kg",
+      "disposalDefault": "Компост",
+      "recyclable": true,
+      "co2": 2.1,
+      "active": true
+    },
+    {
+      "id": "confectionery-samples",
+      "name": "Кондитерлік өнімдер үлгілерінің қалдықтары",
+      "unit": "kg",
+      "disposalDefault": "Компост",
+      "recyclable": true,
+      "co2": 2.4,
+      "active": true
+    },
+    {
+      "id": "fruit-veg",
+      "name": "Жеміс-көкөніс қалдықтары",
+      "unit": "kg",
+      "disposalDefault": "Компост",
+      "recyclable": true,
+      "co2": 1.8,
+      "active": true
+    },
+    {
+      "id": "aluminium",
+      "name": "Алюминий банкалар",
+      "unit": "kg",
+      "disposalDefault": "Қайта өңдеу",
+      "recyclable": true,
+      "co2": 0.7,
+      "active": true
+    },
+    {
+      "id": "vegetable-peels",
+      "name": "Көкөніс қабықтары",
+      "unit": "kg",
+      "disposalDefault": "Компост",
+      "recyclable": true,
+      "co2": 1.8,
+      "active": true
+    },
+    {
+      "id": "meat-trimmings",
+      "name": "Ет өнімдерінің кесінділері",
+      "unit": "kg",
+      "disposalDefault": "ҚТҚ шығару",
+      "recyclable": false,
+      "co2": 5.6,
+      "active": true
+    },
+    {
+      "id": "plate-waste",
+      "name": "Залдан шыққан тағам қалдықтары",
+      "unit": "kg",
+      "disposalDefault": "ҚТҚ шығару",
+      "recyclable": false,
+      "co2": 2.5,
+      "active": true
+    },
+    {
+      "id": "unsold",
+      "name": "Сатылмаған өнім қалдықтары",
+      "unit": "kg",
+      "disposalDefault": "Артық тағамды беру",
+      "recyclable": true,
+      "co2": 2.7,
+      "active": true
+    },
+    {
+      "id": "used-oil",
+      "name": "Пайдаланылған май",
+      "unit": "l",
+      "disposalDefault": "Арнайы жинау",
+      "recyclable": true,
+      "co2": 3,
+      "active": true
+    },
+    {
+      "id": "cardboard",
+      "name": "Картон ыдыс",
+      "unit": "kg",
+      "disposalDefault": "Қайта өңдеу",
+      "recyclable": true,
+      "co2": 0.6,
+      "active": true
+    },
+    {
+      "id": "coffee-grounds",
+      "name": "Кофе сығындысы",
+      "unit": "kg",
+      "disposalDefault": "Компост",
+      "recyclable": true,
+      "co2": 1.5,
+      "active": true
+    },
+    {
+      "id": "food-waste",
+      "name": "Тамақ қалдықтары",
+      "unit": "kg",
+      "disposalDefault": "ҚТҚ шығару",
+      "recyclable": false,
+      "co2": 2.5,
+      "active": true
+    }
+  ],
+  "members": [
+    {
+      "id": "U-1",
+      "name": "Жауапты тұлға",
+      "email": "user@atu.kz",
+      "role": "User",
+      "org": "1, 2-корпустар асхана кешені (ЖК «Искандер»)",
+      "active": true,
+      "passwordHash": "6a79a86f109d2d5c132999830b9745cb:ab6e902310eff2ded58addc9bd15c23dd81514e1198320a72f23f2af58b5b5573329422227d8cf42b1b85df03cd52342c52514ee67a7b6dc7dd5bd84d9d230d1"
+    },
+    {
+      "id": "U-2",
+      "name": "Тексеруші",
+      "email": "reviewer@atu.kz",
+      "role": "Reviewer",
+      "org": "ATU",
+      "active": true,
+      "passwordHash": "6c034e1d1017c0274d01b20778e48f5e:378e62eeb4cf348e56bcff00d918670b4ad336f85e1bdb429c7869c3f4bac8c508f6de7c5832e1e52f4efc4795d214233f8e0aa1f903d43572875f6a75135a75"
+    },
+    {
+      "id": "U-3",
+      "name": "Әкімші",
+      "email": "admin@atu.kz",
+      "role": "Administrator",
+      "org": "ATU",
+      "active": true,
+      "passwordHash": "d978ffab78a19e04239798aee87c4eb8:8eb5707fd38685d0c1a6835c2733a1197cf4bd398b8f36c0935428bbdd1e22d166a0c8befeeee04638a8cdc4df713530f8e21c1408ed576a2baa1069631ec677"
+    },
+    {
+      "id": "U-4",
+      "name": "Басшылық",
+      "email": "leadership@atu.kz",
+      "role": "Leadership",
+      "org": "ATU",
+      "active": true,
+      "passwordHash": "fce4581f04bce5b9d63013c88f9c4444:2a99874e1edaa70a55133dcdcbf488610a0a28c15a342944305311bc74d446a5028329c462f5796497047516e2d0680c131539e2f67ace4e5c9d71ac448b3d2b"
+    }
+  ],
+  "reminderKeys": [
+    "2026-11:BC",
+    "2026-11:CP",
+    "2026-11:INN",
+    "2026-11:FTD"
+  ],
+  "reminderRuns": {
+    "2026-11": {
+      "time": "2026-11-10T11:52:04.707Z",
+      "created": 4
+    }
+  },
+  "demoDatasetVersion": 4,
+  "schemaVersion": 4,
+  "disposalMethods": [
+    "ҚТҚ шығару",
+    "ҚТҚ шығару (қоқыс жәшігі)",
+    "Қайта өңдеу",
+    "Компост",
+    "Арнайы жинау",
+    "Артық тағамды беру"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ecofood-atu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "bot": "node --env-file=.env telegram-bot.mjs"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  }
+}
